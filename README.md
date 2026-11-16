@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m a Python Developer building Full stack projects using Angular, TypeScript, JavaScript, HTML, SCSS, and Bootstrap.  Python and AI development, working with Python, FastAPI, Django, SQL, and exploring Generative AI, LLMs, RAG, and AI-powered applications. I’ve also built a Student Management System with an Angular frontend and Python/FastAPI backend, although the frontend repository is currently private. I use GitHub to document my learning, practice Python programming, and build real-world projects as I continue growing toward a career in Python and AI development.
+I’m a AI Full Stack building Full stack projects using Angular, TypeScript, JavaScript, HTML, SCSS, and Bootstrap.  Python and AI development, working with Python, FastAPI, Django, SQL, and exploring Generative AI, LLMs, RAG, and AI-powered applications. I’ve also built a Student Management System with an Angular frontend and Python/FastAPI backend, although the frontend repository is currently private. I use GitHub to document my learning, practice Python programming, and build real-world projects as I continue growing toward a career in Python and AI development.
 
 
 ## 🌐 Socials:
